@@ -17,4 +17,10 @@ button {
   font-size: 16px;
   border-radius: 8px;
   cursor: pointer;
+}img {
+  border-radius: 50%;
+}
+a {
+  color: lime;
+  text-decoration: none;
 }

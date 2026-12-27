@@ -1,3 +1,3 @@
 document.getElementById("btn").addEventListener("click", () => {
-  alert("E dey work! JavaScript don connect.");
+  alert("At your service, Mr. Otoo. I am coding already.");
 });
