@@ -42,3 +42,11 @@ li {
   padding: 12px;
   border-radius: 8px;
 }
+button {
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #00c853;
+  transform: scale(1.05);
+}
