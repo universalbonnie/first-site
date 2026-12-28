@@ -35,3 +35,10 @@ img {
   border-radius: 50%;
   border: 3px solid lime;
 }
+li {
+  background: #222;
+  width: 200px;
+  margin: 10px auto;
+  padding: 12px;
+  border-radius: 8px;
+}
