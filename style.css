@@ -71,3 +71,13 @@ li {
   color: #222;
   box-shadow: 0 4px 12px rgba(0,0,0,0.15);
 }
+.whatsapp-btn {
+  display: inline-block;
+  background: #25D366;
+  color: white;
+  padding: 14px 28px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 24px;
+}
