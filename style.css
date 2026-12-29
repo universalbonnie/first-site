@@ -50,3 +50,18 @@ button:hover {
   background: #00c853;
   transform: scale(1.05);
 }
+img {
+  width: 200px;
+  border-radius: 12px;
+}
+.gallery {
+  display: flex;
+  gap: 16px;
+}
+
+.gallery img {
+  width: 33%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 12px;
+}
