@@ -1,13 +1,14 @@
 body {
   font-family: Arial, sans-serif;
-  background: #111;
-  color: white;
+  background: linear-gradient(135deg, #ff7e5f, #feb47b, #ffcc70);
+  color: #222;
   text-align: center;
   padding: 60px 20px;
+  min-height: 100vh;
 }
 
 h1 {
-  color: lime;
+  color: #5b2100;
 }
 
 button {
@@ -64,4 +65,9 @@ img {
   height: 220px;
   object-fit: cover;
   border-radius: 12px;
+}
+li {
+  background: white;
+  color: #222;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
 }
